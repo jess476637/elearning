@@ -1,0 +1,38 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Arial, sans-serif; background: #f2f5fa; color: #222; }
+nav { background: #1F3864; color: #fff; padding: 12px 24px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px; }
+nav a { color: #fff; text-decoration: none; margin-left: 14px; }
+nav .logo { font-weight: bold; font-size: 18px; }
+nav .user { margin-left: 14px; opacity: .8; font-size: 14px; }
+nav .btn-out { background: #c0392b; padding: 6px 12px; border-radius: 6px; }
+main { max-width: 960px; margin: 24px auto; padding: 0 16px; }
+h1 { color: #1F3864; }
+h2 { color: #1F3864; margin-top: 28px; }
+.carte { background: #fff; padding: 20px; border-radius: 10px; box-shadow: 0 2px 8px rgba(0,0,0,.1); margin-bottom: 16px; }
+.carte.petite { max-width: 380px; margin: 40px auto; }
+.grille { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 16px; }
+.stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+.stats .carte { text-align: center; }
+.stats strong { display: block; font-size: 32px; color: #1F3864; }
+label { display: block; margin: 12px 0 4px; font-weight: bold; font-size: 14px; }
+input[type=text], input[type=email], input[type=password], textarea, select { width: 100%; padding: 9px; border: 1px solid #bbb; border-radius: 6px; font-size: 14px; font-family: inherit; }
+button, .bouton { display: inline-block; background: #1F3864; color: #fff; border: 0; padding: 10px 16px; border-radius: 6px; cursor: pointer; text-decoration: none; font-size: 14px; margin-top: 12px; }
+button:hover, .bouton:hover { background: #2c4f8f; }
+.danger { background: #c0392b; }
+.danger:hover { background: #a93226; }
+.petit { padding: 6px 10px; margin-top: 0; }
+.flash { padding: 10px 14px; border-radius: 6px; }
+.flash.ok { background: #e3f4e6; color: #1e6b2e; }
+.flash.erreur { background: #fde4e1; color: #a12d22; }
+.vide { color: #777; font-style: italic; }
+.barre { background: #e0e5ee; border-radius: 6px; height: 10px; overflow: hidden; margin: 10px 0 4px; }
+.barre div { background: #2e9e5b; height: 100%; }
+.defile { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; background: #fff; border-radius: 10px; overflow: hidden; }
+th, td { padding: 10px; text-align: left; border-bottom: 1px solid #e3e7ee; font-size: 14px; }
+th { background: #d9e2f3; color: #1F3864; }
+td.actions { display: flex; gap: 8px; align-items: center; }
+td.actions form { margin: 0; }
+.contenu { line-height: 1.6; margin-bottom: 8px; }
+.question { margin-bottom: 20px; }
+.choix { font-weight: normal; margin: 6px 0; cursor: pointer; }

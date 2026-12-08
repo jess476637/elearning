@@ -1,0 +1,19 @@
+PLATEFORME E-LEARNING (PHP + MySQL)
+
+COMPTES DE TEST
+  Administrateur : admin@elearning.mg / admin123
+  Étudiant       : créer un compte depuis la page "Inscription"
+
+INSTALLATION SUR DEBIAN (en root)
+  1. apt install mariadb-server php-mysql -y
+  2. systemctl restart php8.4-fpm   (adapter au numéro de version PHP)
+  3. mysql < database.sql           (lancer depuis ce dossier)
+  4. Copier le projet dans le dossier du site, par exemple :
+       cp -r ./* /var/www/monsite/
+       chown -R www-data:www-data /var/www/monsite
+  5. Ouvrir http://localhost/ dans le navigateur
+
+NOTES
+  - Si le site est dans un sous-dossier, modifier BASE_URL dans config.php.
+  - Utilisateur MySQL de l'application : elearning / elearning123 (voir config.php et database.sql).
+  - Progression d'un cours : 50 % quand la lecture est terminée + 50 % quand le quiz est passé.
